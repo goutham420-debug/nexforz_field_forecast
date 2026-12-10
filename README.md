@@ -34,3 +34,12 @@ Follow these steps to set up and run the environment locally:
    ```bash
    python src/smoke_test.py
    ```
+## Task 8: Interactive Streamlit Yield Forecast App
+
+### Run Inference Web App
+1. Activate the virtual environment: `venv\Scripts\activate`
+2. Launch the Streamlit application from the repository root:
+   ```cmd
+   streamlit run app.py
+  Adjust the sidebar sensor sliders (Temperature, Humidity, CO₂) to inspect real-time harvest predictions and humidity sensitivity curves.
+
