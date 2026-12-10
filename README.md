@@ -43,3 +43,6 @@ Follow these steps to set up and run the environment locally:
    streamlit run app.py
   Adjust the sidebar sensor sliders (Temperature, Humidity, CO₂) to inspect real-time harvest predictions and humidity sensitivity curves.
 
+## Task 9: Cloud Deployment & Monitoring
+- **Live Deployed App:** https://nexforzfieldforecast-jetusxzs9ifzbhabpztrdp.streamlit.app/
+- **Monitoring & Retrain Plan:** Documented in `docs/monitoring.md` with live inference logging to `logs/predictions.csv`.
